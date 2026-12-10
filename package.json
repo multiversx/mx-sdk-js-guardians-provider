@@ -20,9 +20,9 @@
     "url": "git+https://github.com/multiversx/mx-sdk-js-guardians-provider.git"
   },
   "devDependencies": {
-    "@multiversx/sdk-core": "^16.0.0",
+    "@multiversx/sdk-core": "^16.1.0",
     "@types/node": "26.6.6",
-    "axios": "1.21.0",
+    "axios": "1.22.0",
     "typescript": "7.0.2"
   },
   "peerDependencies": {
